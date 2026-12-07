@@ -114,12 +114,3 @@ Features include:
 - Stack size tracking.
 - Compile-time capacity validation.
 
-## 👨‍💻 Author
-
-**Your Name**
-
-C++ Programming | Exception Handling | Templates | Generic Programming
-
----
-
-⭐ If you find this repository useful, consider giving it a star!
